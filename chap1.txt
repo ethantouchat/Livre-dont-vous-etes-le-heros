@@ -1,0 +1,39 @@
+histoire 
+
+                   
+                                        CHAP1
+
+             if oui                                       if non
+                                        CHAP2
+
+      if non                    if oui       if oui                     if non 
+                                        CHAP3
+
+ if non   if oui           non if      if oui       if non         ifnon          if oui
+ 
+ resume des choix
+
+
+CHAP1 
+Tu fais partie d'une équipe de cinq chasseurs envoyés explorer un donjon de rang D.
+
+La mission devait être simple.
+
+Mais après seulement quelques minutes, quelque chose d'anormal se produit.
+
+Le sol tremble. Les murs se fissurent. Une immense porte noire apparaît au fond de la salle.
+
+[ALERTE — DONJON INSTABLE]
+
+Un chasseur hurle :
+
+— C'est impossible ! Ce donjon vient de changer de rang !
+
+Une créature gigantesque surgit des ténèbres. Tes coéquipiers prennent la fuite.
+
+Tu essaies de courir, mais une pierre s'effondre sur ta jambe.
+
+Devant toi, deux possibilités :
+
+les aidez ou fuir 
+

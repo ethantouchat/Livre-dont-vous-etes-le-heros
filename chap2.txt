@@ -1,0 +1,51 @@
+CHAP2
+si tu aides 
+Tu retournes chercher le chasseur. Tu réussis à le libérer, mais la créature te frappe violemment.
+
+Alors que tu perds connaissance, ton coéquipier murmure :
+
+— Merci... Je te dois la vie.
+
+Soudain, une fenêtre bleue apparaît devant tes yeux.
+
+[CONDITION SECRÈTE DÉBLOQUÉE]
+
+Tu as démontré une volonté de survivre malgré le danger.
+
+Une fenêtre apparaît. Que fais-tu ?
+
+accepter ou refuser 
+
+
+
+si tu fuis 
+Tu prends une profonde inspiration.
+
+Derrière toi, tes anciens coéquipiers hurlent de terreur.
+
+— ATTENDS ! NE NOUS ABANDONNE PAS !
+
+Tu hésites une fraction de seconde.
+
+Puis tu prends ta décision.
+
+Tu cours.
+
+Tu traverses les décombres, esquives les attaques de la créature et franchis la mystérieuse porte noire.
+
+CLAC.
+
+La porte se referme derrière toi.
+
+Le silence.
+
+Tu te retrouves dans une immense salle circulaire. Des statues gigantesques sont alignées contre les murs. Au centre se trouve un autel noir entouré de symboles inconnus.
+
+Soudain, une voix résonne dans ta tête.
+
+— Tu as choisi ta propre survie plutôt que celle des autres...
+
+— Intéressant.
+
+Une fenêtre bleue apparaît.
+ accepter ou refuser

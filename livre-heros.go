@@ -1,31 +1,30 @@
-package livre
+package main
 
-func main
+import "fmt"
 
+func main() {
+	var choix string
 
-histoire
- 3-4 passages avec des if
+	fmt.Println("===  ===")
+	fmt.Println("")
+	fmt.Println(" !")
 
-L histoire en données
-chaque passage par un dictionnaire
-(objet, map selon ton langage)
-Toutes les scènes sont dans un grand dictionnaire indexé par identifiant
+	fmt.Println("\nQue fais-tu ?")
+	fmt.Println("A - ")
+	fmt.Println("B - ")
+	fmt.Print("\nTon choix : ")
+	fmt.Scan(&choix)
 
+	if choix == "A" || choix == "a" {
+		fmt.Println("")
+		fmt.Println("")
+		fmt.Println("")
 
-moteur 
-boucle qui affiche le passage courant
-propose les choix, lit la réponse et passe au passage suivant. 
-Le moteur ne doit rien savoir de l histoire.
+	} else if choix == "B" || choix == "b" {
+		fmt.Println("")
+		fmt.Println("")
 
-Les fins : un passage sans choix termine la partie.
-
-
-L état du joueur : ajoute des points de vie et un inventaire. 
-Certains passages en modifient,
-certains choix ne sont disponibles que si on a un objet 
-(« Ouvrir la porte avec la clé »).
-L histoire dans un fichier :
-déplace toute l histoire dans un fichier JSON et charge-la au démarrage.
-
-
-    
+	} else {
+		fmt.Println("Choix invalide.")
+	}
+}
